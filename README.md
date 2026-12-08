@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Myskina Chowdary Raparla 👋
 
-<!--
-**myskina22/myskina22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Aspiring Software Developer
 
-Here are some ideas to get you started:
+## 👩‍💻 About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science and Engineering graduate passionate about software development, problem-solving and building user-friendly applications. Interested in Python, database management and web development.
+
+## 🛠️ Technical Skills
+
+- Programming: Python, C
+- Frontend: HTML, CSS, JavaScript
+- Database: SQL, MySQL
+- Tools: Git, GitHub, VS Code
+- Core Concepts: OOP, DBMS, Data Structures
+
+## 🚀 Projects
+
+- [FarmBridge](https://github.com/myskina22/farm-bridge)
+- [Optimizing Doctor Availability](https://github.com/myskina22/optimzing_doctor)
+- [Threadworks](https://github.com/myskina22/Threadworks)
+
+## 🌱 Currently Learning
+
+- Python Backend Development
+- JavaScript
+- Problem Solving
+
+## 🤝 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/myskina-chowdary-raparla-007a9829a)
+
+📍 Hyderabad, India
