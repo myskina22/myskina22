@@ -29,5 +29,6 @@ Computer Science and Engineering graduate passionate about software development,
 ## 🤝 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/myskina-chowdary-raparla-007a9829a)
+- - [Portfolio](YOUR_PORTFOLIO_URL)
 
-📍 Hyderabad, India
+📍 Andhra Pradesh, India
